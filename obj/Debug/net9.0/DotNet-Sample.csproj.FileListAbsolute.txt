@@ -1,0 +1,14 @@
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\bin\Debug\net9.0\DotNet-Sample.exe
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\bin\Debug\net9.0\DotNet-Sample.deps.json
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\bin\Debug\net9.0\DotNet-Sample.runtimeconfig.json
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\bin\Debug\net9.0\DotNet-Sample.dll
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\bin\Debug\net9.0\DotNet-Sample.pdb
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.AssemblyInfoInputs.cache
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.AssemblyInfo.cs
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.csproj.CoreCompileInputs.cache
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.dll
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\refint\DotNet-Sample.dll
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.pdb
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\DotNet-Sample.genruntimeconfig.cache
+C:\Moyons\Projects\DevOps\Personal_CICD\DotNet-Sample\obj\Debug\net9.0\ref\DotNet-Sample.dll

@@ -1,0 +1,16 @@
+name: CI/CD pipeline
+
+#1. Define when the workflow should run
+on: push # Runs on a push to any branch
+
+#2. Define the jobs that will run in this workflow
+jobs: 
+  build: 
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v2
+      - name: Install Dependencies
+        run: npm install
+      - name: Run Test
+        run: npm test
